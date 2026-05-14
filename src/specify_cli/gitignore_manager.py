@@ -70,6 +70,7 @@ AGENT_DIRECTORIES = [
     AgentDirectory("kiro", ".kiro/", False, "Kiro CLI (rebrand of Amazon Q — registered in PR #626)"),
     AgentDirectory("antigravity", ".agent/", False, "Google Antigravity"),
     AgentDirectory("copilot", ".github/copilot/", True, "GitHub Copilot (user settings)"),
+    AgentDirectory("pi", ".pi/", False, "Pi Coding Agent"),
 ]
 
 # Runtime/generated artifacts that should never be tracked.

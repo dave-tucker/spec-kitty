@@ -773,6 +773,7 @@ def init(  # noqa: C901
         "roo": ".roo/",
         "q": ".amazonq/",
         "kiro": ".kiro/",
+        "pi": ".pi/",
     }
 
     notice_entries = []

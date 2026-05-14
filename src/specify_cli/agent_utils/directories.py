@@ -27,6 +27,7 @@ AGENT_DIRS: list[tuple[str, str]] = [
     (".amazonq", "prompts"),
     (".kiro", "prompts"),
     (".agent", "workflows"),
+    (".pi", "commands"),
 ]
 
 # Mapping from agent directory to agent key (for config.yaml)
@@ -45,6 +46,7 @@ AGENT_DIR_TO_KEY = {
     ".amazonq": "q",  # q, not amazonq (legacy — Kiro rebrand migrates to .kiro)
     ".kiro": "kiro",
     ".agent": "antigravity",
+    ".pi": "pi",
 }
 
 

@@ -18,6 +18,7 @@ AI_CHOICES = {
     "kiro": "Kiro CLI (formerly Amazon Q Developer CLI)",
     "antigravity": "Google Antigravity",
     "vibe": "Mistral Vibe",
+    "pi": "Pi Coding Agent",
 }
 
 MISSION_CHOICES = {
@@ -44,7 +45,7 @@ SCRIPT_TYPE_CHOICES = {"sh": "POSIX Shell (bash/zsh)", "ps": "PowerShell"}
 DEFAULT_TEMPLATE_REPO = "spec-kitty/spec-kitty"
 
 # IDE-integrated agents that don't require CLI installation
-IDE_AGENTS = {"cursor", "windsurf", "copilot", "kilocode", "antigravity"}
+IDE_AGENTS = {"cursor", "windsurf", "copilot", "kilocode", "antigravity", "pi"}
 
 AGENT_COMMAND_CONFIG: dict[str, dict[str, str]] = {
     "claude": {"dir": ".claude/commands", "ext": "md", "arg_format": "$ARGUMENTS"},
@@ -60,6 +61,7 @@ AGENT_COMMAND_CONFIG: dict[str, dict[str, str]] = {
     "q": {"dir": ".amazonq/prompts", "ext": "md", "arg_format": "$ARGUMENTS"},
     "kiro": {"dir": ".kiro/prompts", "ext": "md", "arg_format": "$ARGUMENTS"},
     "antigravity": {"dir": ".agent/workflows", "ext": "md", "arg_format": "$ARGUMENTS"},
+    "pi": {"dir": ".pi/commands", "ext": "md", "arg_format": "$ARGUMENTS"},
 }
 
 # Skill installation classes (PRD section 6)
@@ -83,6 +85,7 @@ AGENT_SKILL_CONFIG: dict[str, dict[str, str | list[str] | None]] = {
     "q":            {"class": SKILL_CLASS_WRAPPER, "skill_roots": None},
     "kiro":         {"class": SKILL_CLASS_SHARED,  "skill_roots": [".agents/skills/", ".kiro/skills/"]},
     "antigravity":  {"class": SKILL_CLASS_SHARED,  "skill_roots": [".agents/skills/", ".agent/skills/"]},
+    "pi":           {"class": SKILL_CLASS_SHARED,  "skill_roots": [".agents/skills/", ".pi/skills/"]},
 }
 
 BANNER = """

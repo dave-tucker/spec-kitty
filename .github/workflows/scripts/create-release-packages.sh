@@ -185,13 +185,16 @@ build_variant() {
     q)
       mkdir -p "$base_dir/.amazonq/prompts"
       generate_commands q md "\$ARGUMENTS" "$base_dir/.amazonq/prompts" "$script" ;;
+    pi)
+      mkdir -p "$base_dir/.pi/commands"
+      generate_commands pi md "\$ARGUMENTS" "$base_dir/.pi/commands" "$script" ;;
   esac
   ( cd "$base_dir" && zip -r "../spec-kitty-template-${agent}-${script}-${NEW_VERSION}.zip" . )
   echo "Created $GENRELEASES_DIR/spec-kitty-template-${agent}-${script}-${NEW_VERSION}.zip"
 }
 
 # Determine agent list
-ALL_AGENTS=(claude gemini copilot cursor qwen opencode windsurf codex kilocode auggie roo q)
+ALL_AGENTS=(claude gemini copilot cursor qwen opencode windsurf codex kilocode auggie roo q pi)
 ALL_SCRIPTS=(sh ps)
 
 

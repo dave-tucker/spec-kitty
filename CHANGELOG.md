@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Support for **Pi Coding Agent** (`pi`): added to `AI_CHOICES`, `AGENT_COMMAND_CONFIG`, `AGENT_SKILL_CONFIG`, `AGENT_DIRS`, `AGENT_DIR_TO_KEY`, `IDE_AGENTS`, gitignore manager, release scripts, and init agent folder map.
 
 ### Changed
 

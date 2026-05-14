@@ -40,5 +40,7 @@ gh release create "$VERSION" \
   .genreleases/spec-kitty-template-roo-ps-"$VERSION".zip \
   .genreleases/spec-kitty-template-q-sh-"$VERSION".zip \
   .genreleases/spec-kitty-template-q-ps-"$VERSION".zip \
+  .genreleases/spec-kitty-template-pi-sh-"$VERSION".zip \
+  .genreleases/spec-kitty-template-pi-ps-"$VERSION".zip \
   --title "Spec Kitty Templates - $VERSION_NO_V" \
   --notes-file release_notes.md
